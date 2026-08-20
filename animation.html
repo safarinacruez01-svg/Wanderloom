@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+div {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  background-color: violet;
+  animation-name: myAnimation;
+  animation-duration: 14s;
+}
+
+@keyframes myAnimation {
+  /*from {background-color: red;}
+  to {background-color: yellow;}*/
+   0%   {background-color:violet; left:0px; top:0px;}
+  25%  {background-color:lavenderblush; left:200px; top:0px;}
+  50%  {background-color:aquamarine; left:200px; top:200px;}
+  75%  {background-color:lightskyblue; left:0px; top:200px;}
+  100% {background-color:violet; left:0px; top:0px;}
+
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Animation</h1>
+
+<div></div>
+
+<p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>
+
+</body>
+</html>
+
+

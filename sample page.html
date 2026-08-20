@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ROAMLY</title>
+</head>
+<style>
+    .navbar{
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        background-color:rgb(231, 182, 118);
+        display:flex;
+        list-style: none;
+        margin:0px;
+        padding:5px;
+        gap:15px;
+        color:darkolivegreen;
+    }
+    .navbar li{
+        position:relative;
+    }
+    .navbar li:hover .dropdown {
+    display: block;
+     }
+
+    .navbar a{
+        display:block;
+        text-decoration:none;
+        background-color:brown;
+    }
+    .navbar:hover{
+        background-color:cornflowerblue;
+        cursor:pointer;
+    }
+    .dropdown{
+        font-family:Arial, Helvetica, sans-serif;
+        background-color:rgb(228, 179, 119);
+        position:absolute;
+        display:block;
+        left:0px;
+        color:black
+    }
+    .dropdown:hover{
+        display:block;
+        background-color:cornflowerblue;
+        cursor:pointer;
+    }
+</style>
+<body>
+    <ul class="navbar"><!--navigation bar-->
+        <li class="dropdown">
+        <a href="#home">HOME</a>
+        <ul>
+            <li>Spots</li>
+            <li>Places</li>
+            <li>Packages</li>
+        </ul>
+         </li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+</body>
+</html>
